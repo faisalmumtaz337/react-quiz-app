@@ -1,0 +1,304 @@
+{
+  "questions": [
+    {
+      "category": "HTML",
+      "question": "Which HTML element is used to define the main navigation links of a page?",
+      "options": ["<section>", "<nav>", "<header>", "<aside>"],
+      "correctOption": 1,
+      "points": 10
+    },
+    {
+      "category": "HTML",
+      "question": "What is the purpose of the alt attribute on an <img> tag?",
+      "options": [
+        "Sets the image alignment",
+        "Provides alternative text for accessibility and broken images",
+        "Defines the image cache duration",
+        "Specifies a tooltip on click"
+      ],
+      "correctOption": 1,
+      "points": 10
+    },
+    {
+      "category": "HTML",
+      "question": "Which HTML5 input type automatically validates an email address format?",
+      "options": [
+        "type=\"text\"",
+        "type=\"mail\"",
+        "type=\"email\"",
+        "type=\"address\""
+      ],
+      "correctOption": 2,
+      "points": 10
+    },
+    {
+      "category": "HTML",
+      "question": "What does the defer attribute do on a <script> tag?",
+      "options": [
+        "Blocks HTML parsing until the script executes",
+        "Downloads the script in parallel and executes it after HTML parsing completes",
+        "Runs the script only after the window load event",
+        "Loads the script only on user interaction"
+      ],
+      "correctOption": 1,
+      "points": 20
+    },
+    {
+      "category": "HTML",
+      "question": "Which semantic HTML element represents self-contained content such as a blog post or news card?",
+      "options": ["<article>", "<span>", "<figure>", "<main>"],
+      "correctOption": 0,
+      "points": 20
+    },
+    {
+      "category": "HTML",
+      "question": "Which attribute links a <label> explicitly to a specific form <input> element?",
+      "options": ["name", "target", "for", "bind"],
+      "correctOption": 2,
+      "points": 20
+    },
+    {
+      "category": "CSS",
+      "question": "Which CSS property controls the space between an element's content and its border?",
+      "options": ["margin", "padding", "gap", "spacing"],
+      "correctOption": 1,
+      "points": 10
+    },
+    {
+      "category": "CSS",
+      "question": "In CSS Flexbox, which property aligns items along the main axis?",
+      "options": [
+        "align-items",
+        "justify-content",
+        "flex-wrap",
+        "align-content"
+      ],
+      "correctOption": 1,
+      "points": 10
+    },
+    {
+      "category": "CSS",
+      "question": "Which CSS selector has the highest specificity among the following?",
+      "options": [".card .title", "div p span", "#header-nav", "a:hover"],
+      "correctOption": 2,
+      "points": 20
+    },
+    {
+      "category": "CSS",
+      "question": "What does box-sizing: border-box change about how an element's width is calculated?",
+      "options": [
+        "Includes margin inside the declared width",
+        "Includes padding and border inside the declared width",
+        "Ignores padding completely",
+        "Automatically sets width to 100%"
+      ],
+      "correctOption": 1,
+      "points": 20
+    },
+    {
+      "category": "CSS",
+      "question": "Which CSS unit is always relative to the root (<html>) element's font size?",
+      "options": ["em", "vw", "rem", "ch"],
+      "correctOption": 2,
+      "points": 20
+    },
+    {
+      "category": "CSS",
+      "question": "In CSS Grid, what does grid-template-columns: repeat(3, 1fr) create?",
+      "options": [
+        "Three rows of 1px each",
+        "Three equal-width columns sharing available space",
+        "A 3-column layout fixed at 100px each",
+        "Three overlapping grid tracks"
+      ],
+      "correctOption": 1,
+      "points": 30
+    },
+    {
+      "category": "JavaScript",
+      "question": "Which array method creates a new array containing only elements that pass a test condition?",
+      "options": ["map()", "forEach()", "filter()", "reduce()"],
+      "correctOption": 2,
+      "points": 10
+    },
+    {
+      "category": "JavaScript",
+      "question": "What is the result of typeof null in JavaScript?",
+      "options": ["\"null\"", "\"undefined\"", "\"object\"", "\"boolean\""],
+      "correctOption": 2,
+      "points": 20
+    },
+    {
+      "category": "JavaScript",
+      "question": "Which keyword declares a block-scoped variable whose reference cannot be reassigned?",
+      "options": ["var", "let", "const", "static"],
+      "correctOption": 2,
+      "points": 10
+    },
+    {
+      "category": "JavaScript",
+      "question": "What does Promise.all() do if one of the passed promises rejects?",
+      "options": [
+        "Ignores the rejection and resolves the rest",
+        "Immediately rejects with that first rejection reason",
+        "Retries the failed promise automatically",
+        "Returns null for the rejected item"
+      ],
+      "correctOption": 1,
+      "points": 30
+    },
+    {
+      "category": "JavaScript",
+      "question": "In the JavaScript event loop, which queue has higher priority after the call stack empties?",
+      "options": [
+        "Macrotask queue (setTimeout)",
+        "Microtask queue (Promise callbacks)",
+        "Rendering animation queue",
+        "DOM event listener queue"
+      ],
+      "correctOption": 1,
+      "points": 30
+    },
+    {
+      "category": "JavaScript",
+      "question": "What is a closure in JavaScript?",
+      "options": [
+        "A syntax for closing browser windows",
+        "A function bundled together with references to its lexical outer scope",
+        "A method to freeze an object's properties",
+        "A class destructor function"
+      ],
+      "correctOption": 1,
+      "points": 20
+    },
+    {
+      "category": "React",
+      "question": "What is the fundamental building block of React user interfaces?",
+      "options": ["Components", "Controllers", "Templates", "Directives"],
+      "correctOption": 0,
+      "points": 10
+    },
+    {
+      "category": "React",
+      "question": "How does data flow naturally in React applications?",
+      "options": [
+        "From parents to children via props",
+        "From children to parents automatically",
+        "Directly through global DOM nodes",
+        "Two-way binding by default"
+      ],
+      "correctOption": 0,
+      "points": 10
+    },
+    {
+      "category": "React",
+      "question": "What triggers a UI re-render in a React function component?",
+      "options": [
+        "Mutating a regular local variable",
+        "Updating component state",
+        "Changing a CSS class outside React",
+        "Calling console.log inside JSX"
+      ],
+      "correctOption": 1,
+      "points": 20
+    },
+    {
+      "category": "React",
+      "question": "When should you pass a function updater like setCount((c) => c + 1) to state?",
+      "options": [
+        "Only when fetching remote data",
+        "When the next state depends on the previous state",
+        "To prevent the component from rendering",
+        "Only inside useEffect cleanup"
+      ],
+      "correctOption": 1,
+      "points": 30
+    },
+    {
+      "category": "React",
+      "question": "If you pass an initializer function useState(() => computeInitial()), when does React run it?",
+      "options": [
+        "On every re-render",
+        "Only on the initial render",
+        "Every time state updates",
+        "Only when the component unmounts"
+      ],
+      "correctOption": 1,
+      "points": 30
+    },
+    {
+      "category": "React",
+      "question": "Why is the key prop important when rendering a list of elements in React?",
+      "options": [
+        "It styles each list item automatically",
+        "It helps React identify which items changed, added, or were removed",
+        "It passes data to the parent component",
+        "It replaces the need for state"
+      ],
+      "correctOption": 1,
+      "points": 20
+    },
+    {
+      "category": "Laravel",
+      "question": "Which Artisan command generates a new Eloquent model along with its database migration?",
+      "options": [
+        "php artisan make:model Post -m",
+        "php artisan create:model Post --db",
+        "php artisan db:model Post",
+        "php artisan model:init Post"
+      ],
+      "correctOption": 0,
+      "points": 10
+    },
+    {
+      "category": "Laravel",
+      "question": "Where are web routes using session state and CSRF protection typically defined in Laravel?",
+      "options": [
+        "routes/api.php",
+        "routes/web.php",
+        "config/routes.php",
+        "app/Http/Kernel.php"
+      ],
+      "correctOption": 1,
+      "points": 10
+    },
+    {
+      "category": "Laravel",
+      "question": "What is the primary purpose of Laravel Middleware?",
+      "options": [
+        "Compiling Blade templates into raw SQL",
+        "Filtering and inspecting HTTP requests entering the application",
+        "Managing Composer package versions",
+        "Generating CSS assets via Vite"
+      ],
+      "correctOption": 1,
+      "points": 20
+    },
+    {
+      "category": "Laravel",
+      "question": "Which Eloquent method eager loads relationships to prevent the N+1 query problem?",
+      "options": ["loadAll()", "with()", "joinModel()", "attach()"],
+      "correctOption": 1,
+      "points": 30
+    },
+    {
+      "category": "Laravel",
+      "question": "Which Blade directive protects HTML forms against Cross-Site Request Forgery in Laravel?",
+      "options": ["@token", "@csrf", "@secure", "@auth"],
+      "correctOption": 1,
+      "points": 20
+    },
+    {
+      "category": "Laravel",
+      "question": "Which Artisan command applies all pending database migrations?",
+      "options": [
+        "php artisan db:push",
+        "php artisan migrate",
+        "php artisan schema:sync",
+        "php artisan make:migrate"
+      ],
+      "correctOption": 1,
+      "points": 10
+    }
+  ]
+}
